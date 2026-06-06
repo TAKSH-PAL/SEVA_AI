@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer ambient glowing circle hint -->
+    <path
+        android:fillColor="#0FFFFEA0"
+        android:pathData="M54,54m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0" />
+        
+    <!-- Electric energetic bolt path center-safe -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M54,22 L72,52 L56,52 L66,86 L36,54 L50,54 Z" />
+        
+</vector>
